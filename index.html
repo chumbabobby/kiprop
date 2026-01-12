@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Machakos University</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            margin: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        h3 {
+            color: green;
+        }
+
+        p {
+            font-size: 16px;
+        }
+
+        form {
+            background-color: #f2f2f2;
+            padding: 15px;
+            width: 400px;
+            border-radius: 5px;
+        }
+
+        input[type="text"],
+        input[type="password"],
+        input[type="file"] {
+            width: 100%;
+            padding: 6px;
+            margin-top: 5px;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 8px 15px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <marquee direction="right" scrollamount="12">
+        <strong>WELCOME</strong>
+    </marquee>
+
+    <h1>Machakos University</h1>
+    <h3>ICT Department</h3>
+    <h5>BSc Computer Science</h5>
+    <h6>Information Technology</h6>
+
+    <hr>
+
+    <p style="color:orange;">BSc Computer Science.</p>
+    <p style="color:brown;">Machakos University.</p>
+
+    <form>
+        <h3>Student Registration</h3>
+
+        <label>First Name:</label>
+        <input type="text" name="firstname"><br><br>
+
+        <label>Last Name:</label>
+        <input type="text" name="lastname"><br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password"><br><br>
+
+        <strong>Age:</strong><br>
+        <input type="radio" name="age" value="under25"> Under 25<br>
+        <input type="radio" name="age" value="26-35"> 26–35<br>
+        <input type="radio" name="age" value="36-45"> 36–45<br>
+        <input type="radio" name="age" value="over45"> Over 45<br><br>
+
+        <strong>Ethnicity:</strong><br>
+        <input type="checkbox" value="kalenjin"> Kalenjin<br>
+        <input type="checkbox" value="kikuyu"> Kikuyu<br>
+        <input type="checkbox" value="somali"> Somali<br>
+        <input type="checkbox" value="luhya"> Luhya<br>
+        <input type="checkbox" value="luo"> Luo<br>
+        <input type="checkbox" value="swahili"> Swahili<br><br>
+
+        <label>Upload File:</label>
+        <input type="file"><br><br>
+
+        <a href="http://www.mksu.ac.ke/html/" target="_blank">
+            Visit Our Official Page
+        </a><br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+
+</body>
+</html>
